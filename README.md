@@ -12,9 +12,9 @@ Both preview commands serve http://localhost:3000, so run them one at a time. Th
 
 ## GitHub Pages
 
-The build stages the contents of `site/` in `dist/` and renames it to `docs/`. The GitHub Actions workflow runs this same build and publishes `docs/` when `main` changes. Source and assets live in `site/`.
+Source and assets live in `site/`. The build stages the contents of `site/` in `dist/` and renames it to `docs/`. After editing the site, run `npm run build` and commit both the source changes and the generated `docs/` output. GitHub Pages publishes `main:/docs` when you push.
 
-Configure **Settings → Pages → Build and deployment → Source** as **GitHub Actions**. Set the Pages custom domain to `realblacktradingnproject.co.za` and enable HTTPS once GitHub shows it is available. The build includes a `CNAME` file for branch-based publishing compatibility. GitHub Actions uses the custom domain set in the repository's Pages settings.
+The Pages source is **Deploy from a branch**, with branch **main** and folder **/docs**. The build copies `site/CNAME` to `docs/CNAME`, keeping `realblacktradingnproject.co.za` in the published output.
 
 ## Enquiries and imagery
 
