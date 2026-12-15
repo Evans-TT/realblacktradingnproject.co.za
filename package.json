@@ -1,0 +1,12 @@
+{
+  "name": "real-black-trading-and-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node --watch --watch-preserve-output scripts/serve.mjs site",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs docs"
+  }
+}

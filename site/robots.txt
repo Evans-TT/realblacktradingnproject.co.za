@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://realblacktradingnproject.co.za/sitemap.xml
