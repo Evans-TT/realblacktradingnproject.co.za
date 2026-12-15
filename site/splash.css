@@ -1,0 +1,41 @@
+.site-splash {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 20px;
+  background: #f3f0e9;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .18s ease, visibility .18s;
+}
+
+.splash-active .site-splash {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.site-splash img {
+  width: min(39vw, 148px);
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.splash-spinner {
+  width: 17px;
+  height: 17px;
+  border: 1px solid #c9c1b4;
+  border-top-color: #1a1b18;
+  border-radius: 50%;
+}
+
+.splash-active .splash-spinner { animation: splash-spin .7s linear infinite; }
+@keyframes splash-spin { to { rotate: 1turn; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .site-splash { display: none; }
+}

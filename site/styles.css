@@ -38,6 +38,13 @@ button { color: inherit; }
 .navigation .header-cta:hover { color: white; background: var(--ink); border-color: var(--ink); }
 .header-cta span, .button span, .email-link span, .text-link span { font-size: 1.15em; font-weight: 400; transition: transform .24s ease; }
 .header-cta:hover span, .button:hover span, .email-link:hover span, .text-link:hover span { transform: translate(3px, -3px); }
+.arrow-icon { position: relative; display: inline-block; width: .92em; height: .92em; flex: 0 0 auto; vertical-align: -.1em; rotate: var(--arrow-direction, 0deg); }
+.arrow-icon::before, .arrow-icon::after { content: ""; position: absolute; top: 50%; }
+.arrow-icon::before { left: .08em; right: .1em; border-top: 1.4px solid currentColor; transform: translateY(-50%); }
+.arrow-icon::after { right: .16em; width: .33em; height: .33em; border-top: 1.4px solid currentColor; border-right: 1.4px solid currentColor; transform: translateY(-50%) rotate(45deg); }
+.arrow-diagonal { --arrow-direction: -45deg; }
+.arrow-up { --arrow-direction: -90deg; }
+.arrow-down { --arrow-direction: 90deg; }
 .menu-toggle { display: none; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.09fr); grid-template-rows: 1fr auto; column-gap: 36px; padding-top: clamp(34px, 4.5vw, 65px); }
