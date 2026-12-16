@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "node --watch --watch-preserve-output scripts/serve.mjs site",
     "build": "node scripts/build.mjs",
-    "build:full": "node scripts/build.mjs --full",
+    "build:full": "npm run build",
     "preview": "node scripts/serve.mjs docs"
   }
 }

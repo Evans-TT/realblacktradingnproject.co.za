@@ -12,9 +12,7 @@ Both preview commands serve http://localhost:3000, so run them one at a time. Th
 
 ## GitHub Pages
 
-The pre-launch build uses `coming-soon/index.html` and copies the brand assets and domain files from `site/`. Run `npm run build` and commit the generated `docs/` output to update the public page.
-
-Use `npm run dev` to view the full website in `site/`. To prepare the full site for launch, run `npm run build:full` and commit the generated `docs/` output. Both builds stage the files in `dist/` and rename it to `docs/`.
+Source and assets live in `site/`. Run `npm run build` to stage the full site in `dist/` and move it to `docs/`. Commit both the source changes and the generated `docs/` output to publish the update.
 
 The Pages source is **Deploy from a branch**, with branch **main** and folder **/docs**. The build copies `site/CNAME` to `docs/CNAME`, keeping `realblacktradingnproject.co.za` in the published output.
 
